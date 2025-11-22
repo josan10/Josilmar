@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Relatório Automação Vale",
+  "description": "Gerador de relatórios de campo para projetos de automação, com suporte a imagens, geração de PDF e envio via WhatsApp.",
+  "requestFramePermissions": []
+}
